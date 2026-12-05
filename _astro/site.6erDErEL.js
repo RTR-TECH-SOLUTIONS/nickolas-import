@@ -1,0 +1,1 @@
+const e={name:"Nickolas Import",city:"Drăgănești-Vlașca",phone:"0760 135 181",phoneHref:"+40760135181",schedule:[{days:"Luni – Vineri",hours:"09:00 – 18:00"},{days:"Sâmbătă",hours:"09:00 – 14:00"}],freeShippingOver:300,shippingFee:19.9,cutoffHour:14,returnDays:14};export{e as s};

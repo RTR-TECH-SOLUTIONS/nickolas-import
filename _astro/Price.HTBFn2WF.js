@@ -1,0 +1,1 @@
+import{p as t,j as s}from"./format.y3CdtKjQ.js";function p({value:e,className:r=""}){const[i,n]=t(e);return s.jsxs("span",{className:`price tnum whitespace-nowrap ${r}`,children:[i,s.jsx("sup",{children:n})," Lei"]})}export{p as P};
